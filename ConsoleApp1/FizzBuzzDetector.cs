@@ -35,12 +35,6 @@ namespace ConsoleApp1
 
             foreach (string word in words)
             {
-
-            }
-
-            
-            foreach (string word in words)
-            {
                 if (fizzBuzzCounter == 14)
                 {
                     fizzBuzzString += " FizzBuzz";
@@ -48,7 +42,6 @@ namespace ConsoleApp1
                     fizzBuzzCounter = 0;
                     fizzCounter = 0;
                     buzzCounter = 0;
-
                 }
                 else if (fizzCounter == 2)
                 {
@@ -57,7 +50,6 @@ namespace ConsoleApp1
                     fizzBuzzCount++;
                     fizzBuzzCounter++;
                     buzzCounter++;
-
                 }
                 else if(buzzCounter == 4)
                 {
@@ -66,8 +58,6 @@ namespace ConsoleApp1
                     fizzBuzzCount++;
                     fizzBuzzCounter++;
                     fizzCounter++;
-
-
                 }
                 else
                 {

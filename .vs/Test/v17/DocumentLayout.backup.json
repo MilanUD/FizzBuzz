@@ -7,7 +7,7 @@
       "RelativeMoniker": "D:0:0:{506BB294-8CE7-474D-BA72-30AF0497D8D0}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\fizzbuzzdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{506BB294-8CE7-474D-BA72-30AF0497D8D0}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\milan\\desktop\\test\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{506BB294-8CE7-474D-BA72-30AF0497D8D0}|ConsoleApp1\\ConsoleApp1.csproj|C:\\Users\\Milan\\Desktop\\Test\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{506BB294-8CE7-474D-BA72-30AF0497D8D0}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -28,7 +28,7 @@
               "RelativeDocumentMoniker": "ConsoleApp1\\FizzBuzzDetector.cs",
               "ToolTip": "C:\\Users\\Milan\\Desktop\\Test\\ConsoleApp1\\FizzBuzzDetector.cs",
               "RelativeToolTip": "ConsoleApp1\\FizzBuzzDetector.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAkwBkAAAByAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-24T14:10:36.21Z",
               "EditorCaption": ""
@@ -43,8 +43,7 @@
               "RelativeToolTip": "ConsoleApp1\\Program.cs",
               "ViewState": "AgIAADMAAAAAAAAAAAAIwEkAAACQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T14:04:22.999Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-24T14:04:22.999Z"
             }
           ]
         }
