@@ -26,6 +26,7 @@ namespace ConsoleApp1
             FizzBuzzDetector solution = detector.getOverlappings(sentence);
             Console.WriteLine(solution.FizzBuzzString);
             Console.WriteLine(solution.FizzBuzzCount);
+
             Console.WriteLine("Unit test 1");
             string sentenceUnitTest1 = "One two three four five";
             FizzBuzzDetector solutionUnitTest1 = detector.getOverlappings(sentenceUnitTest1);
