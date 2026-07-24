@@ -1,0 +1,7 @@
+C:\Users\Milan\Desktop\Test\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Milan\Desktop\Test\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\Milan\Desktop\Test\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\Milan\Desktop\Test\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\Milan\Desktop\Test\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Milan\Desktop\Test\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\Milan\Desktop\Test\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
